@@ -39,4 +39,3 @@ We report:
 - Classification metrics (accuracy, macro/micro/weighted F1)
 - Runtime (vectorization, index/train, search/prediction)
 - Memory / index size
-- Clustering quality (e.g., Dunn index, inter-/intra-class distances)
