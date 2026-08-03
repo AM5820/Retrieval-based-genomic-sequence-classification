@@ -1,5 +1,4 @@
-# Retrieval-based vs Supervised Genomic Sequence Classification
-
+# A Unified Benchmark of Supervised and Retrieval-Based Methods for Viral Genomic Sequence Classi-fication
 This repository contains the code and experiments for our study on **retrieval-based genomic sequence classification** using dense and sparse DNA representations.
 
 We compare **supervised learning** and **dense retrieval** on three viral genotyping tasks, using multiple sequence encodings and index structures.
